@@ -17,7 +17,7 @@
 
 <div align=center>
   
-[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=ALLOMOH&theme=dark&border_radius=14.9&mode=weekly)](https://git.io/streak-stats)
+[![GitHub Streak](https://streak-stats.demolab.com?user=&theme=transparent&hide_border=true&border_radius=2.8&locale=fr&short_numbers=true&mode=weekly)](https://git.io/streak-stats)
 
 </div>
 
