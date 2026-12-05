@@ -12,18 +12,6 @@
 ## 🌱 I’m currently learning how to start full stack development
 ## 💞️ I’m looking to collaborate on gitthub.com
 ## 📫 How to reach me saurakiDev@gmail.com
- 
----
-### stay Focus in your ability
-
-
-<div align=center>
-
-  <img src='assets/image/focus_image.png'  alt="imge stay focus now" style="border-radius:4px" />
-
-</div>
-
-
 ### language used :
 
 <p align="center">
